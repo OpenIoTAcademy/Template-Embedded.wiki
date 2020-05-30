@@ -215,11 +215,11 @@ PUBLIC void publicFunction()
 }
 ```
 
-### 7. Fonksiyonlardan Geri Donus
+### 7. Dinamik Kaynaklarin Iade Edilmesi
 
 Eger bir fonksiyon herhangi bir dinamik kaynak yaratmiyor ve yonetmiyorsa, herhangi bir anda(ornegin hata) fonksiyondan return anahtar kelimesi ile geri donebilir. 
 
-Aksi halde fonksiyonlar tum yaratilan kaynaklari iade edecegi bir block olusturmali ve hata durumunda goto anahtar kelimesi once kaynaklari iade etmeli sonra da hata mesaji donmeli.
+Aksi halde fonksiyonlar tum yaratilan kaynaklari iade edecegi bir block olusturmali ve hata durumunda _goto _anahtar kelimesi once kaynaklari iade etmeli sonra da hata mesaji donmeli.
 
 ```
    int function()
@@ -268,7 +268,9 @@ Aksi halde fonksiyonlar tum yaratilan kaynaklari iade edecegi bir block olusturm
      return result;
    }
 ```
-   
+
+_Kaynaklarin iade edilmesi ayrica Unit Testler ile garanti edilmelidir. Kaynak ayiran fonksiyonlarin mock halleri yazilmali, fonksiyondaki her hata durumu icin test yazilmali (100% Test Coverage) ve fonksiyon sonunda tum kaynaklar iade edilmismi bakilmalidir. _
+
 ### 8. Header File Guards
 
 Header (.h) dosyalari pre-processor koruyuculara sahip olmalidir. 
