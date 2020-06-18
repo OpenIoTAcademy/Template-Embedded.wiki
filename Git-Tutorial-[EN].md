@@ -31,7 +31,11 @@ Using the fork, we create a new copy of the target repository and we may still n
 ### 1.2. Sync your local repository with target repository **
 If you forked the target repository and cloned it before as explained in section 1.1, there is no need to do the same thing for each time. 
 
-Just, the target repository may be modified by other developers and before any effort, the local repository must get all updates from the target repository. 
+Just, the target repository may be modified by other developers and before any effort, the local repository must get all updates from the target repository.
+
+We recommend a hard reset at the beginning of the effort. 
+
+> git reset --hard upstream/master
 
 ## 2. Create a new branch.**
 
