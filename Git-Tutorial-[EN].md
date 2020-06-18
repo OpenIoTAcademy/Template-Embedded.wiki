@@ -24,7 +24,9 @@ For the first time, you may need to set your name and e-mail for the repository 
 
 > git config user.name "Your Name"
 
-Using the fork, we create a new copy of the target repository and we may still need to link the target
+Using the fork, we create a new copy of the target repository and we may still need to link the target repository with our local repository so we add target repository as "remote" in the local. 
+
+> git remote add upstream https://github.com/OpenIoTAcademy/<REPO_NAME>.git
 
 ### 1.2. Sync your local repository with target repository **
 If you forked the target repository and cloned it before as explained in section 1.1, there is no need to do the same thing for each time. 
