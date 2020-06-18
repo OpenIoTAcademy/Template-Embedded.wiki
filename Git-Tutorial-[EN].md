@@ -2,11 +2,11 @@ GIT is an advanced versioning tool and provides many advanced features to simpli
 
 *Open IoT Academy* developers are free to use all GIT features, but Open IoT Academy recommends following instructions to manage the code versioning and contribute on Open IoT Academy. It also simplifies the integration of newbies.
 
-# 1. Get Open IoT Academy Code Base (Repository)
+## 1. Get Open IoT Academy Code Base (Repository)
 
 If you want to contribute to a project, you need to get the project repository. Open IoT Academy does not allow developers to modify the original repository. Instead, a developer shall create its own copy of the target repository using Git Fork, and shall work on the own copy. 
 
-## 1.1. Create a Repository Fork
+### 1.1. Create a Repository Fork
 If you have not forked the target repository yet, just use GitHub UI to fork the target repository.
 
 ![](https://github.com/OpenIoTAcademy/Resources/blob/master/Images/GitHubFork.png)
@@ -26,12 +26,12 @@ For the first time, you may need to set your name and e-mail for the repository 
 
 Using the fork, we create a new copy of the target repository and we may still need to link the target
 
-## 1.2. Sync your local repository with target repository **
+### 1.2. Sync your local repository with target repository **
 If you forked the target repository and cloned it before as explained in section 1.1, there is no need to do the same thing for each time. 
 
 Just, the target repository may be modified by other developers and before any effort, the local repository must get all updates from the target repository. 
 
-# 2. Create a new branch.**
+## 2. Create a new branch.**
 
 When you need to modify Open IoT Academy code base, please create a new branch. Open IoT Academy recommends a new branch from the latest master branch which has the latest modifications; please check out the master branch first,
 
@@ -53,7 +53,7 @@ Example; if create a branch for *Issue 56* in GitHub Issues page, branch name mu
 
 Once the new branch is created, you can start to work in the new branch.
 
-# 3. Committing Changes**
+## 3. Committing Changes**
 
 Once the modifications have done or want to save intermediate changes in the local branch, commit the modifications. Use *git commit* command with -am parameters to commit your changes (-a: git add -m: message)
 
@@ -71,7 +71,7 @@ Example; if the branch name is T-56 and your commit message is “Feature XXX is
 
 > git commit -am "T-56 : Feature XXX is implemented "
 
-## 3.1 Squash Commits (Merge multiple commits into a single commit):** You may want to commit your changes for intermediate steps like step1, step2 as a backup during the development and once all effort is done, please merge all of your intermediate commits into a single commit before pushing to the remote; *Open IoT Academy* especially expects a clean and straightforward git history.
+### 3.1 Squash Commits (Merge multiple commits into a single commit):** You may want to commit your changes for intermediate steps like step1, step2 as a backup during the development and once all effort is done, please merge all of your intermediate commits into a single commit before pushing to the remote; *Open IoT Academy* especially expects a clean and straightforward git history.
 
 Example
 
@@ -109,7 +109,7 @@ Once you have done your modification, you can type 'ESC', ':', 'w' and 'q' to sa
 
 Your commits are merged into a single commit.
 
-# 4. Push Your Local Changes to Remote**
+## 4. Push Your Local Changes to Remote**
 
 Once all modifications are done, please push local changes to remote using *git push* command, but before that, you need to be sure whether if your local branch is still up-to-date by remote. It is because while you are developing your code, other commits might be merged to master branch and new commits may conflict with yours. 
 
@@ -131,7 +131,7 @@ Example, if the branch name is T-56, use
 
 Now, your changes are in the remote, and you can create a Pull Request in GithHub UI from your remote branch to the master branch.
 
-**5. Fixing Code Review Bugs and Comments.**
+## 5. Fixing Code Review Bugs and Comments.**
 
 Open IOT Academy uses built-in Github code review tool to review code modifications in the pull request. The developer has to fix code review bugs and comments. Once the developer is fixed the issues,
 
@@ -147,5 +147,3 @@ If the repository master, accepts the changes and your changes pass all tests, t
 Until Code Review completed, you may need to push several commits about fixes, but buggy commits and intermediate commits to fix the issues should not appear in the stable mainline (master branch).
 
 Herein, the repository master uses Squash option while merging the accepted pull request.
-
- 
