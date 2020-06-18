@@ -123,13 +123,13 @@ In that case, you may have conflicts, so please solve conflicts first; please us
 
 > git push origin {LOCAL_BRANCH_NAME}
 
-**IMP **: Please select same names for local and remote branches.
+Example, if you are working on the master branch, use 
 
-Example, if the branch name is T-56, use 
+> git push origin master
 
-> git push origin T-56 : T-56
+Now, your changes are in your remote, and you can create a Pull Request in GithHub UI from your remote branch to the master branch of the target repository.
 
-Now, your changes are in the remote, and you can create a Pull Request in GithHub UI from your remote branch to the master branch.
+
 
 ## 5. Fixing Code Review Bugs and Comments.**
 
