@@ -5,7 +5,7 @@ GIT is an advanced versioning tool and provides many advanced features to simpli
 **1. Get Open IoT Academy Code Base (Repository)**
 If you want to contribute to a project, you need to get the project repository. Open IoT Academy does not allow developers to modify the original repository. Instead, a developer shall create its own copy of the target repository using Git Fork, and shall work on the own copy. 
 
-**1.1. Create a Repository Fork **
+## 1.1. Create a Repository Fork
 If you have not forked the target repository yet, just use GitHub UI to fork the target repository.
 
 ![](https://github.com/OpenIoTAcademy/Resources/blob/master/Images/GitHubFork.png)
