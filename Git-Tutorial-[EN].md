@@ -3,6 +3,14 @@ GIT is an advanced versioning tool and provides many advanced features to simpli
 *Open IoT Academy* developers are free to use all GIT features, but Open IoT Academy recommends following instructions to manage the code versioning and contribute on Open IoT Academy. It also simplifies the integration of newbies.
 
 **1. Get Open IoT Academy Code Base (Repository)**
+If you want to contribute in a project, you need to get the project repository. Open IoT Academy does not allow developers to modify the original repository. Instead, a developer shall create its own copy of the target repository using Git Fork, and shall work on the own copy. 
+
+If you have not forked the target repository yet, just use GitHub UI to fork the target repository.
+(Example, if you want to contribute in SecureBootloader, use the Fork button in Secure Bootloader page)
+
+![](https://github.com/OpenIoTAcademy/Resources/blob/master/Images/GitHubFork.png)
+
+
 
 Use *git clone* command to clone Open IOT Academy repository from remote to your local.
 
@@ -123,7 +131,7 @@ Open IOT Academy uses built-in Github code review tool to review code modificati
 
 - a. Commits modifications first in the local branch (Section 3)
 - b. Push commits to the remote branch. 
-  **[IMP]** Please do not squash commits until code review is completed. Just push new commits otherwise code review tools maynot differentiate modifications in squashed commits and does not update the code review.
+  **[IMP]** Please do not squash commits until code review is completed. Just push new commits otherwise code review tools may not differentiate modifications in squashed commits and does not update the code review.
 - c. Once fixes pushed to remote, Pull Requests will be updated automatically. If reviewers do not accept the changes or they have added new bugs/comments, the developer must repeat the steps until the review is completed accepted.
 
 **Final**
