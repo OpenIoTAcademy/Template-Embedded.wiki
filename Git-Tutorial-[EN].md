@@ -55,7 +55,7 @@ Or, you could pull all changes if you don't have any unrelated commit in your lo
 
 ## 3. Committing Changes**
 
-Once the modifications have done or want to save intermediate changes in the local branch, commit the modifications. Use *git commit* command with -am parameters to commit your changes (-a: git add -m: message)
+Once the modifications have done or want to save intermediate changes in the local branch, please commit the modifications. Use *git commit* command with -am parameters to commit your changes (-a: git add -m: message)
 
 > git commit -am "T-{IssueNo} : The Commit Message"
 
@@ -67,11 +67,11 @@ or if you would like to commit only some of the modified files, instead of all m
 
 > "T-{TicketNo} : {Your Commit Message}"
 
-Example; if the branch name is T-56 and your commit message is “Feature XXX is implemented”, then the comment message should be like following
+Example; if the ticket name is T-56 and your commit message is “Feature XXX is implemented”, then the comment message should be like following
 
 > git commit -am "T-56 : Feature XXX is implemented "
 
-### 3.1 Squash Commits (Merge multiple commits into a single commit):** You may want to commit your changes for intermediate steps like step1, step2 as a backup during the development and once all effort is done, please merge all of your intermediate commits into a single commit before pushing to the remote; *Open IoT Academy* especially expects a clean and straightforward git history.
+### 3.1 Squash Commits (Merge multiple commits into a single commit):** You may want to commit your changes for intermediate steps like step1, step2 as a backup during the development and once all effort is done, please merge all your intermediate commits into a single commit before pushing to the remote; *Open IoT Academy* especially expects a clean and straightforward git history.
 
 Example
 
@@ -117,11 +117,11 @@ All conflict must be solved in the local before pushing the remote.
 
 To solve that, please fetch all commits from the remote master; just rebase your local branch with remote master.
 
-> git pull --rebase origin master
+> git pull --rebase upstream/master
 
-In that case, you may have conflicts, so please solve conflicts first; please use "git mergetool" to resolve the conflicts). After conflicts are resolved,  please push your code to remote.
+In that case, you may have conflicts, so please solve conflicts first; please use "git mergetool" to resolve the conflicts). After conflicts are resolved, please push your code to remote.
 
-> git push origin {LOCAL_BRANCH_NAME}:{REMOTE_BRANCH_NAME}
+> git push origin {LOCAL_BRANCH_NAME}
 
 **IMP **: Please select same names for local and remote branches.
 
