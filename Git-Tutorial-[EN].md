@@ -43,7 +43,13 @@ We recommend checking out the local master and applying a hard reset at the begi
 ## 2. Working with branches**
 The developer is free to use any branch during the development and can use its local master for development unless the developer does not work on two different tasks.
 
-The important thing is that the working branch must be up-to-date with the master branch of the target repository.
+The important thing is that the working branch must be up-to-date with the master branch of the target repositor.
+
+If you have just started a new task, we recommend a hard reset to master branch of the target repository.
+
+> git reset --hard upstream/master
+
+Or, you could pull all changes if you don't have any unrelated commit in your local branch.
 
 > git pull --rebase upstream/master
 
