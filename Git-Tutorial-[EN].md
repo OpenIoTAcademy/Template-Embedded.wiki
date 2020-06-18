@@ -2,7 +2,8 @@ GIT is an advanced versioning tool and provides many advanced features to simpli
 
 *Open IoT Academy* developers are free to use all GIT features, but Open IoT Academy recommends following instructions to manage the code versioning and contribute on Open IoT Academy. It also simplifies the integration of newbies.
 
-**1. Get Open IoT Academy Code Base (Repository)**
+# 1. Get Open IoT Academy Code Base (Repository)
+
 If you want to contribute to a project, you need to get the project repository. Open IoT Academy does not allow developers to modify the original repository. Instead, a developer shall create its own copy of the target repository using Git Fork, and shall work on the own copy. 
 
 ## 1.1. Create a Repository Fork
@@ -25,14 +26,12 @@ For the first time, you may need to set your name and e-mail for the repository 
 
 Using the fork, we create a new copy of the target repository and we may still need to link the target
 
-**1.2. Sync your local repository with target repository **
+## 1.2. Sync your local repository with target repository **
 If you forked the target repository and cloned it before as explained in section 1.1, there is no need to do the same thing for each time. 
 
 Just, the target repository may be modified by other developers and before any effort, the local repository must get all updates from the target repository. 
 
-
-
-**2. Create a new branch.**
+# 2. Create a new branch.**
 
 When you need to modify Open IoT Academy code base, please create a new branch. Open IoT Academy recommends a new branch from the latest master branch which has the latest modifications; please check out the master branch first,
 
@@ -54,7 +53,7 @@ Example; if create a branch for *Issue 56* in GitHub Issues page, branch name mu
 
 Once the new branch is created, you can start to work in the new branch.
 
-**3. Committing Changes**
+# 3. Committing Changes**
 
 Once the modifications have done or want to save intermediate changes in the local branch, commit the modifications. Use *git commit* command with -am parameters to commit your changes (-a: git add -m: message)
 
@@ -72,15 +71,15 @@ Example; if the branch name is T-56 and your commit message is “Feature XXX is
 
 > git commit -am "T-56 : Feature XXX is implemented "
 
-**3.1 Squash Commits (Merge multiple commits into a single commit):** You may want to commit your changes for intermediate steps like step1, step2 as a backup during the development and once all effort is done, please merge all of your intermediate commits into a single commit before pushing to the remote; *Open IoT Academy* especially expects a clean and straightforward git history.
+## 3.1 Squash Commits (Merge multiple commits into a single commit):** You may want to commit your changes for intermediate steps like step1, step2 as a backup during the development and once all effort is done, please merge all of your intermediate commits into a single commit before pushing to the remote; *Open IoT Academy* especially expects a clean and straightforward git history.
 
 Example
 
 > git commit -am "T-999 : Initial implementation for Ticket 999"
 
-> git commit -am "T-999 : Comments are added"
+> git commit -am "Comments are added"
 
-> git commit -am "T-999 : Unittest are implemented"
+> git commit -am "Unittest are implemented"
 
 In the above case, you will have tree intermediate commits, please merge them into a single commit using *git rebase -i* (i: interactive) command.
 
@@ -110,7 +109,7 @@ Once you have done your modification, you can type 'ESC', ':', 'w' and 'q' to sa
 
 Your commits are merged into a single commit.
 
-**4. Push Your Local Changes to Remote**
+# 4. Push Your Local Changes to Remote**
 
 Once all modifications are done, please push local changes to remote using *git push* command, but before that, you need to be sure whether if your local branch is still up-to-date by remote. It is because while you are developing your code, other commits might be merged to master branch and new commits may conflict with yours. 
 
