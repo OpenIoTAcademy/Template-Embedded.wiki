@@ -33,8 +33,9 @@ If you forked the target repository and cloned it before as explained in section
 
 Just, the target repository may be modified by other developers and before any effort, the local repository must get all updates from the target repository.
 
-We recommend a hard reset at the beginning of the effort. 
+We recommend checking out the local master and applying a hard reset at the beginning of the effort. 
 
+> git checkout master
 > git reset --hard upstream/master
 
 ## 2. Create a new branch.**
