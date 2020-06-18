@@ -129,9 +129,16 @@ Example, if you are working on the master branch, use
 
 Now, your changes are in your remote, and you can create a Pull Request in GithHub UI from your remote branch to the master branch of the target repository.
 
+## 5. Creating Pull Request.**
+Please use GITHUB UI to create a Pull Request(PR). First, open your repository in Github, and press the "New Pull Request" button. 
 
+![](https://github.com/OpenIoTAcademy/Resources/blob/master/Images/PR1.png) 
 
-## 5. Fixing Code Review Bugs and Comments.**
+Then, please select the branch which has your new commits from the red rectangle "2" below, than press 
+
+![](https://github.com/OpenIoTAcademy/Resources/blob/master/Images/PR2.png)
+
+## 6. Fixing Code Review Bugs and Comments.**
 
 Open IOT Academy uses built-in Github code review tool to review code modifications in the pull request. The developer has to fix code review bugs and comments. Once the developer is fixed the issues,
 
