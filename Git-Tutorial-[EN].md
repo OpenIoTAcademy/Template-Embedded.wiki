@@ -40,27 +40,12 @@ We recommend checking out the local master and applying a hard reset at the begi
 
 > git reset --hard upstream/master
 
-## 2. Create a new branch.**
+## 2. Working with branches**
+The developer is free to use any branch during the development and can use its local master for development unless the developer does not work on two different tasks.
 
-When you need to modify Open IoT Academy code base, please create a new branch. Open IoT Academy recommends a new branch from the latest master branch which has the latest modifications; please check out the master branch first,
+The important thing is that the working branch must be up-to-date with the master branch of the target repository.
 
-> git checkout master
-
-And rebase your local master with the remote master to get latest commits from the remote master.
-
-> git pull --rebase origin master
-
-Now create a new branch from the local master branch. Please use *git checkout* command with -b parameters to create a new branch.
-
-> git checkout -b <NEW_BRANCH_NAME>
-
-**IMPORTANT - Branch Name Convention:** Commits and tickets (GitHub Issues) in the repository should be mapped to trace the commits easily. So, when creating a new branch, please use the following notation.
-
-> T-{IssueNo}
-
-Example; if create a branch for *Issue 56* in GitHub Issues page, branch name must be T-56)
-
-Once the new branch is created, you can start to work in the new branch.
+> git pull --rebase upstream/master
 
 ## 3. Committing Changes**
 
