@@ -20,11 +20,12 @@ When you clone a git repository, a _local master_ branch is created and tracks _
 Now, go to the directory and start to use the repository.
 
 For the first time, you may need to set your name and e-mail for the repository which will be shown as author details. 
+
 > git config user.email "you@example.com"
 
 > git config user.name "Your Name"
 
-Using the fork, we create a new copy of the target repository and we may still need to link the target repository with our local repository so we add target repository as "remote" in the local. 
+Using the fork, we create a new copy of the target repository and it is better to need to link the target repository with our local repository. 
 
 > git remote add upstream https://github.com/OpenIoTAcademy/<REPO_NAME>.git
 
