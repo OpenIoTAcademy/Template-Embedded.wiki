@@ -3,18 +3,16 @@ GIT is an advanced versioning tool and provides many advanced features to simpli
 *Open IoT Academy* developers are free to use all GIT features, but Open IoT Academy recommends following instructions to manage the code versioning and contribute on Open IoT Academy. It also simplifies the integration of newbies.
 
 **1. Get Open IoT Academy Code Base (Repository)**
-If you want to contribute in a project, you need to get the project repository. Open IoT Academy does not allow developers to modify the original repository. Instead, a developer shall create its own copy of the target repository using Git Fork, and shall work on the own copy. 
+If you want to contribute to a project, you need to get the project repository. Open IoT Academy does not allow developers to modify the original repository. Instead, a developer shall create its own copy of the target repository using Git Fork, and shall work on the own copy. 
 
+**1.1. Create a Repository Fork **
 If you have not forked the target repository yet, just use GitHub UI to fork the target repository.
-(Example, if you want to contribute in SecureBootloader, use the Fork button in Secure Bootloader page)
 
 ![](https://github.com/OpenIoTAcademy/Resources/blob/master/Images/GitHubFork.png)
 
+Now, use *git clone* command to clone your repository from remote to your local.
 
-
-Use *git clone* command to clone Open IOT Academy repository from remote to your local.
-
-> git clone https://github.com/OpenIoTAcademy/<REPO_NAME>.git
+> git clone https://github.com/<GIT_USER_NAME>/<REPO_NAME>.git
 
 When you clone a git repository, a _local master_ branch is created and tracks _remote master_ branch.
 
@@ -24,6 +22,15 @@ For the first time, you may need to set your name and e-mail for the repository 
 > git config user.email "you@example.com"
 
 > git config user.name "Your Name"
+
+Using the fork, we create a new copy of the target repository and we may still need to link the target
+
+**1.2. Sync your local repository with target repository **
+If you forked the target repository and cloned it before as explained in section 1.1, there is no need to do the same thing for each time. 
+
+Just, the target repository may be modified by other developers and before any effort, the local repository must get all updates from the target repository. 
+
+
 
 **2. Create a new branch.**
 
