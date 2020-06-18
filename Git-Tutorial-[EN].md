@@ -134,9 +134,9 @@ Please use GITHUB UI to create a Pull Request(PR). First, open your repository i
 
 ![](https://github.com/OpenIoTAcademy/Resources/blob/master/Images/PR1.png) 
 
-Then, please select the branch which has your new commits from the red rectangle "2" below, than press 
+Then, please select the branch which has your new commits, than press "Create Pull Request" button.
 
-![](https://github.com/OpenIoTAcademy/Resources/blob/master/Images/PR2.png)
+![](https://github.com/OpenIoTAcademy/Resources/blob/master/Images/PR3.png)
 
 ## 6. Fixing Code Review Bugs and Comments.**
 
