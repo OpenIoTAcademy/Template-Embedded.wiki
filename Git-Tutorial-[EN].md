@@ -36,6 +36,7 @@ Just, the target repository may be modified by other developers and before any e
 We recommend checking out the local master and applying a hard reset at the beginning of the effort. 
 
 > git checkout master
+
 > git reset --hard upstream/master
 
 ## 2. Create a new branch.**
