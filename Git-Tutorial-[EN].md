@@ -53,7 +53,7 @@ Or, you could pull all changes if you don't have any unrelated commit in your lo
 
 > git pull --rebase upstream/master
 
-## 3. Committing Changes**
+## 3. Committing Changes
 
 Once the modifications have done or want to save intermediate changes in the local branch, please commit the modifications. Use *git commit* command with -am parameters to commit your changes (-a: git add -m: message)
 
@@ -71,7 +71,8 @@ Example; if the ticket name is T-56 and your commit message is “Feature XXX is
 
 > git commit -am "T-56 : Feature XXX is implemented "
 
-### 3.1 Squash Commits (Merge multiple commits into a single commit):** You may want to commit your changes for intermediate steps like step1, step2 as a backup during the development and once all effort is done, please merge all your intermediate commits into a single commit before pushing to the remote; *Open IoT Academy* especially expects a clean and straightforward git history.
+### 3.1 Squash Commits (Merge multiple commits into a single commit):
+You may want to commit your changes for intermediate steps like step1, step2 as a backup during the development and once all effort is done, please merge all your intermediate commits into a single commit before pushing to the remote; *Open IoT Academy* especially expects a clean and straightforward git history.
 
 Example
 
@@ -109,7 +110,7 @@ Once you have done your modification, you can type 'ESC', ':', 'w' and 'q' to sa
 
 Your commits are merged into a single commit.
 
-## 4. Push Your Local Changes to Remote**
+## 4. Push Your Local Changes to Remote
 
 Once all modifications are done, please push local changes to remote using *git push* command, but before that, you need to be sure whether if your local branch is still up-to-date by remote. It is because while you are developing your code, other commits might be merged to master branch and new commits may conflict with yours. 
 
@@ -129,7 +130,7 @@ Example, if you are working on the master branch, use
 
 Now, your changes are in your remote, and you can create a Pull Request in GithHub UI from your remote branch to the master branch of the target repository.
 
-## 5. Creating Pull Request.**
+## 5. Creating a Pull Request.
 Please use GITHUB UI to create a Pull Request(PR). First, open your repository in Github, and press the "New Pull Request" button. 
 
 ![](https://github.com/OpenIoTAcademy/Resources/blob/master/Images/PR1.png) 
@@ -138,7 +139,7 @@ Then, please select the branch which has your new commits, than press "Create Pu
 
 ![](https://github.com/OpenIoTAcademy/Resources/blob/master/Images/PR3.png)
 
-## 6. Fixing Code Review Bugs and Comments.**
+## 6. Fixing Code Review Bugs and Comments.
 
 Open IOT Academy uses built-in Github code review tool to review code modifications in the pull request. The developer has to fix code review bugs and comments. Once the developer is fixed the issues,
 
