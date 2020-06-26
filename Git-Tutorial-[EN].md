@@ -50,6 +50,7 @@ The important thing is that the working branch must be up-to-date with the maste
 If you have just started a new task, we recommend a hard reset to master branch of the target repository.
 
 > git fetch upstream master
+
 > git reset --hard upstream master
 
 Or, you could pull all changes if you don't have any unrelated commit in your local branch.
