@@ -224,10 +224,10 @@ Aksi halde fonksiyonlar tum yaratilan kaynaklari iade edecegi bir block olusturm
 ```
    int function()
    {
-   ​    uint8* data1;
-   ​    uint8* data2;
-   ​    uint8* data3;
-   ​    int result;
+   ​    uint8* data1 = NULL;
+   ​    uint8* data2 = NULL;
+   ​    uint8* data3 = NULL;
+   ​    int result = 0;
 
    ​    data1 = malloc(10);
    ​    if (data1 == NULL)
